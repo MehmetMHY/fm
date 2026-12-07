@@ -191,6 +191,13 @@ To format files that are listed in your `.gitignore` file, use the `--no-gitigno
 fm --no-gitignore .
 ```
 
+## Known Issues
+
+- Git ignore rules may not work when formatting a target outside the current repository. Paths or ignore patterns containing spaces can also break pruning.
+- Formatting a directory inside a Cargo project can affect the entire project, including files outside the target directory and files excluded by `-I`.
+- Formatter failures and files needing formatting in `--check` mode can still result in a successful exit status.
+- On YUM and DNF systems, installation can update all system packages. Some dependencies may also fail to install on certain systems.
+
 ## License
 
 This project is licensed under the [GNU General Public License v3.0](./LICENSE).
