@@ -4,6 +4,8 @@
 
 **fm** is a CLI tool currently in early development, designed to format scripts across various projects. This tool offers more control over formatting compared to relying on an IDE. While it's still in development, it's fully usable! If you're interested in contributing, feel free to fork the repo and submit a PR.
 
+> **AI coding agents**: Read [AGENTS.md](AGENTS.md) before making any changes. It covers the project structure, shell conventions, verification commands, formatter integration, and safety guidance.
+
 ## Requirements
 
 - [shfmt](https://github.com/mvdan/sh)
@@ -107,6 +109,14 @@ This is **optional**, but if you want to remove **fm** from your system:
 
 ```bash
 bash uninstall.sh
+```
+
+## Development
+
+The `fm` project is formatted and cleaned up using the tool itself, `fm`. After making any changes, format the project by running the following command from the repository root, assuming `fm` is installed and set up:
+
+```bash
+fm .
 ```
 
 ## Usage
